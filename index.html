@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Victor | Personal Portfolio</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      body {
+        background: #0f172a;
+        color: #e5e7eb;
+        line-height: 1.6;
+      }
+      a {
+        color: #38bdf8;
+        text-decoration: none;
+      }
+      header {
+        background: #020617;
+        padding: 20px;
+        text-align: center;
+      }
+      header h1 {
+        font-size: 2.2rem;
+      }
+      header p {
+        color: #94a3b8;
+      }
+      nav {
+        margin-top: 10px;
+      }
+      nav a {
+        margin: 0 10px;
+        font-weight: bold;
+      }
+      section {
+        padding: 40px 20px;
+        max-width: 900px;
+        margin: auto;
+      }
+      h2 {
+        margin-bottom: 15px;
+        color: #38bdf8;
+      }
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 15px;
+      }
+      .cards {
+        background: #020617;
+        padding: 20px;
+        border-radius: 10px;
+      }
+      footer {
+        text-align: center;
+        padding: 20px;
+        background: #020617;
+        color: #94a3b8;
+      }
+      button {
+        padding: 10px 15px;
+        border: none;
+        border-radius: 6px;
+        background: #38bdf8;
+        color: #020617;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Victor</h1>
+      <p>Gamer | Soccer Player | Liverpool Fan</p>
+      <nav></nav>
+    </header>
+    <section id="about">
+      <h2>Abaout Me</h2>
+      <img
+        src="images/ojwang.jpg"
+        alt="me"
+        style="width: 100px; border-radius: 45px; height: 150px"
+      />
+      <p>
+        Hi I'm Victor from Kenya. A very talented soccer player, love games like
+        GTA and Call Of Duty, and i am a big fan of Liverpool FC.
+      </p>
+    </section>
+    <section id="skills">
+      <div class="cards">
+        <div class="card">C.O.D 2</div>
+        <div class="card">C.O.D MW2</div>
+        <div class="card">GTA San Andreas</div>
+        <div class="card">NFS The Run</div>
+      </div>
+    </section>
+    <section id="football">
+      <h2>Football</h2>
+      <p>I enjoy watching and analyzing football matches.</p>
+      <div class="cards">
+        <div class="card">
+          <img src="images/OIP.webp" alt="liverpool" style="width: 80px" />
+          <h3>Favourite team</h3>
+          <p>Liverpool Footbal Club</p>
+          <a href="https://www.liverpool.com" target="_blank"
+            >official website</a
+          >
+        </div>
+        <div class="card">
+          <img src="images/tentpic.jpg" alt="" style="width: 80px" />
+          <h3>Highlights</h3>
+          <p>watch match highlight and goals</p>
+          <a
+            href="https://www.instagram.com/reel/DUQFwV6jaXV/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+            >insagram highlight</a
+          >
+        </div>
+        <div class="card">
+          <img
+            src="images/WhatsApp Image 2026-02-03 at 12.58.54 PM.jpeg"
+            alt=""
+            style="width: 80px"
+          />
+          <h3>My Position.</h3>
+          <p>Midfielder(10) / Striker</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div id="contact">
+        <h2>Contact</h2>
+        <p>
+          Email: <a href="mailto:oduorv502@gmail.com"></a>oduorv502@gmail.com
+        </p>
+
+        <p>
+          <a href="https://www.instagram.com/_oduor10" target="_blank"
+            >Insatagram</a
+          >
+          |
+          <a href="https://wa.me/254113640008" target="_blank">WhatsApp</a>
+        </p>
+        <br />
+        <button onclick="alert('thanks for visiting my portfolio')">
+          Say Hi
+        </button>
+      </div>
+    </section>
+    <footer>
+      <p>&copy; 2026 Victor. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
